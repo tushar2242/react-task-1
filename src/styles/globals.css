@@ -1,0 +1,23 @@
+.expense-outer,
+.expense-outer1 {
+  border: solid 1px black;
+
+  padding: 10px;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.expense-outer form,
+.expense-outer1 form {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.expense-outer1 {
+  border: none;
+}
